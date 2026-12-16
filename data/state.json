@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T13:24:07.883Z",
+  "updatedAt": "2026-12-16T01:18:56.528Z",
   "hashes": {
-    "best": "f9de17de33e03bc286a75bd81e8e26c3dfe3daf8de5f1a9a17cd691f622ae910",
-    "high-value-gifts": "c733f5b818abab4192a54d39b0bbac67f074977f3b3851ac655cda1a8decd8f8",
+    "best": "882b8b67565747d2af55596d17a83134d546d57f1ca639205df10599429a728c",
+    "high-value-gifts": "ecc262e29869ad38265a414ef9547c6464b7f9ce00b76eee57d04f9f390593c4",
     "dbs-livefresh-altitude-posbeveryday": "7bb1ddacc61d4e77ff4300873e70581d4af306ae6853ffe3c52263367335ac85",
     "campaign-index": "be321945ef7b99d4ab4ea92c828898b2fd28835b8dd28657ef650bf9676edd3a",
-    "tracker-milelion": "a37b359d7a013a2de5df002f6b6ebd1c59ee383293deb2f62a9da103b627e117",
-    "tracker-sethisfy-june-2026": "f79575839ffada5d58bd322f90d5ce13b3b84c8dafe86bc3c644c599832ca7ee",
+    "tracker-milelion": "de90079f23c3fdbf3959ed5ee73ef681800bbf2d8c4d4db64de8c1fa5d128c1f",
+    "tracker-sethisfy-june-2026": "33deb1f3a9beb2687cced1aaf414ec00441e463865485fc6aa079bb2592fd9bd",
     "rewards-tnc-2026-01": "5d1d23a75eb99dc39badffa1bfdd6602f7640d45b13a455153955998775beb2f"
   },
   "reported": [
